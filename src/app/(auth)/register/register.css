@@ -1,0 +1,11 @@
+.glass-panel {
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.code-gradient {
+  background: linear-gradient(
+    135deg,
+    rgba(19, 200, 236, 0.1) 0%,
+    rgba(16, 31, 34, 0) 100%
+  );
+}
